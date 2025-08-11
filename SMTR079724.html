@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tabla de contenido HTML</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      width: 550px;
+      height: 350px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      border-radius: 8px;
+      overflow: hidden;
+      margin: 20px auto;
+    }
+
+    table, th, td {
+      border: 1.5px solid #444;
+      text-align: center;
+      padding: 10px 15px;
+    }
+
+    thead {
+      background-color: #2E86C1;
+      color: white;
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #f0f8ff;
+    }
+
+    tbody tr:nth-child(odd) {
+      background-color: #ffffff;
+    }
+
+    tbody tr:hover {
+      background-color: #d6eaff;
+      transition: background-color 0.3s ease;
+    }
+
+    td {
+      color: #333;
+      font-size: 0.95em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Contenido de la asignatura (Desarrollo de sitios web)</h1>
+  </header>
+
+  <table>
+    <thead>
+      <tr>
+        <th colspan="3">Contenidos</th>
+      </tr>
+      <tr>
+        <th>N°</th>
+        <th>Conociendo la web</th>
+        <th>Contenido</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Introducción</td>
+        <td>Origen de Internet y sus recursos</td>
+      </tr>
+      <tr>
+        <td rowspan="2">2</td>
+        <td>Conceptos básicos</td>
+        <td>Generalidades para el diseño de sitios web.</td>
+      </tr>
+      <tr>
+        <td>Estructura HTML</td>
+        <td>Elementos básicos y estructuras</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
